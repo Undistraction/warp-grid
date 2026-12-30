@@ -9,7 +9,7 @@ Published to npm as `warp-grid` (v4.2.0, MIT license). Repository: `undistractio
 ## Tech Stack
 
 - **Language:** TypeScript 5.8 (strict mode)
-- **Runtime:** Node.js 22.13.1 (see `.nvmrc`)
+- **Runtime:** Node.js 26.15.1 (see `.nvmrc`)
 - **Package manager:** pnpm 9.15.4
 - **Build:** Vite 6 (library mode, outputs ES + CJS to `dist/`)
 - **Testing:** Vitest 3 with jest-extended matchers
