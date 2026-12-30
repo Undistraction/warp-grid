@@ -16,7 +16,7 @@
     "/src",
     "/docs"
   ],
-  "homepage": "https://warp-grid.undistraction.com",
+  "homepage": "https://warp-grid-editor.undistraction.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Undistraction/warp-grid.git"

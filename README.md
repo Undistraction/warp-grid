@@ -5,17 +5,15 @@
 </h1>
 
 <p align="center">
-
-![NPM Version](https://img.shields.io/npm/v/warp-grid)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/undistraction/warp-grid/release.yml)
-[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/dwyl/esta/issues)
-
+  <a href="https://github.com/Undistraction/warp-grid/releases/latest"><img src="https://img.shields.io/npm/v/warp-grid" alt="NPM Version" /></a>
+  <a href="https://github.com/Undistraction/warp-grid/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License" /></a>
+  <a href="https://github.com/Undistraction/warp-grid/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/undistraction/warp-grid/release.yml" alt="GitHub Actions Workflow Status" /></a>
+  <a href="https://github.com/Undistraction/warp-grid/issues"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat" alt="contributions welcome" /></a>
 </p>
 
 This package allows you to create a complex grid and distort it, taking the concept of a [Coons patch](https://en.wikipedia.org/wiki/Coons_patch) and applying it to a grid system, meaning the grid is not bounded by four straight lines, but by four cubic Bézier curves. This allows you to create some very strange and interesting grids that would be very difficult to generate with traditional graphics software.
 
-There is an [editor](https://warp-grid.undistraction.com) which allows you to generate and manipulate a grid, giving access to all the configuration available.
+Use the [Warp Grid editor](https://warp-grid-editor.undistraction.com) to experiment with grid layouts and Bézier easing.
 
 The package provides a set of powerful configuration options to define the grid including variable- or fixed-width/height columns and gutters, control over distribution of rows and columns using Bézier easing, and access to different types of interpolation, as well as the option to provide your own interpolation.
 
@@ -35,7 +33,7 @@ npm add warp-grid
 yarn add warp-grid
 ```
 
-[Package Documentation](http://warp-grid-docs.undistraction.com/) (TypeDoc generated).
+[Package Documentation](https://warp-grid-docs.undistraction.com/) (TypeDoc generated).
 
 This package is written in TypeScript and exports its types.
 
@@ -324,7 +322,7 @@ The grid provides a very powerful way of controlling the distribution of lines a
 
 ```
 
-The easiest way to understand what effect the different values have is to play with the [editor](https://warp-grid.undistraction.com).
+The easiest way to understand what effect the different values have is to play with the [editor](https://warp-grid-editor.undistraction.com).
 
 Here is a full example of a grid definition:
 
