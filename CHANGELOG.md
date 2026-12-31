@@ -1,3 +1,9 @@
+## [5.0.2](https://github.com/Undistraction/warp-grid/compare/v5.0.1...v5.0.2) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** Update dependency ml-matrix to v6.15.1 ([#42](https://github.com/Undistraction/warp-grid/issues/42)) ([e67586f](https://github.com/Undistraction/warp-grid/commit/e67586f869d89bb16677747783f802789d025210))
+
 ## [5.0.1](https://github.com/Undistraction/warp-grid/compare/v5.0.0...v5.0.1) (2026-02-23)
 
 ### Bug Fixes
