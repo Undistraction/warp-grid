@@ -98,10 +98,5 @@
     "coons-patch": "4.1.0",
     "fast-memoize": "2.5.2",
     "ml-matrix": "6.15.1"
-  },
-  "pnpm": {
-    "overrides": {
-      "conventional-changelog-conventionalcommits": ">= 8.0.0"
-    }
   }
 }
