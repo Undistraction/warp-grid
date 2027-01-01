@@ -12,8 +12,8 @@ importers:
         specifier: 4.1.3
         version: 4.1.3
       bezier-easing:
-        specifier: 2.1.0
-        version: 2.1.0
+        specifier: 3.2.0
+        version: 3.2.0
       bezier-js:
         specifier: 6.1.4
         version: 6.1.4
@@ -1477,8 +1477,8 @@ packages:
   before-after-hook@4.0.0:
     resolution: {integrity: sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ==}
 
-  bezier-easing@2.1.0:
-    resolution: {integrity: sha512-gbIqZ/eslnUFC1tjEvtz0sgx+xTK20wDnYMIA27VA04R7w6xxXQPZDbibjA9DTWZRA2CXtwHykkVzlCaAJAZig==}
+  bezier-easing@3.2.0:
+    resolution: {integrity: sha512-QOKIYCgHd06gsQg0G9k1/JnzzZ+PT99qqUmgRHQ+r5PI/gsjCn0l7LXW6gtXoPhVJviIjP01xg9E7eNime9fVw==}
 
   bezier-js@6.1.4:
     resolution: {integrity: sha512-PA0FW9ZpcHbojUCMu28z9Vg/fNkwTj5YhusSAjHHDfHDGLxJ6YUKrAN2vk1fP2MMOxVw4Oko16FMlRGVBGqLKg==}
@@ -5672,7 +5672,7 @@ snapshots:
 
   before-after-hook@4.0.0: {}
 
-  bezier-easing@2.1.0: {}
+  bezier-easing@3.2.0: {}
 
   bezier-js@6.1.4: {}
 
