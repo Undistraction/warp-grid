@@ -1,3 +1,9 @@
+## [5.0.3](https://github.com/Undistraction/warp-grid/compare/v5.0.2...v5.0.3) (2027-01-01)
+
+### Bug Fixes
+
+* Publish self-contained types and update the build tools ([#63](https://github.com/Undistraction/warp-grid/issues/63)) ([6abe371](https://github.com/Undistraction/warp-grid/commit/6abe37158d15a931a1fe811e7e54d9c6e0bfa2c8))
+
 ## [5.0.2](https://github.com/Undistraction/warp-grid/compare/v5.0.1...v5.0.2) (2026-12-31)
 
 ### Bug Fixes
